@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import AppIcon from './AppIcon.vue'
 import ProjectCard from './ProjectCard.vue'
-import { profile, projects } from '@/data/profile'
+import { projects } from '@/data/profile'
 import { useI18n } from '@/i18n'
 
 const { t } = useI18n()
-const githubUrl = profile.socials.find((social) => social.label === 'GitHub')?.href ?? '#'
 </script>
 
 <template>
