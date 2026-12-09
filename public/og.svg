@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0b10" />
+      <stop offset="1" stop-color="#07080b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#22d3ee" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="980" cy="120" r="380" fill="url(#glow)" />
+  <text x="80" y="250" font-family="Sora, Inter, sans-serif" font-size="30" fill="#9aa3b2">
+    FULLSTACK WEB DEVELOPER
+  </text>
+  <text x="80" y="360" font-family="Sora, Inter, sans-serif" font-size="76" font-weight="700" fill="#f4f5f7">
+    Muchlas
+  </text>
+  <text x="80" y="450" font-family="Sora, Inter, sans-serif" font-size="76" font-weight="700" fill="url(#accent)">
+    Syahlanisyiam
+  </text>
+  <text x="80" y="530" font-family="Inter, sans-serif" font-size="26" fill="#9aa3b2">
+    Vue · TypeScript · Node.js · PostgreSQL
+  </text>
+</svg>
